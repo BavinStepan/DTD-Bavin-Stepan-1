@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE timeTable SYSTEM "timetable.dtd">
+<timeTable>
+    <complexes>
+        <complex code="COMP001">
+            <name>Учебный комплекс №1</name>
+            <address>ул. Центральная, д. 10</address>
+        </complex>
+        <complex code="COMP002">
+            <name>Учебный комплекс №2</name>
+            <address>ул. Школьная, д. 25</address>
+        </complex>
+        <complex code="COMP003">
+            <name>Учебный комплекс №3</name>
+            <address>пр. Студенческий, д. 15</address>
+        </complex>
+    </complexes>
+    
+    <lessons>
+        <lesson no="1" complex="COMP001">
+            <date>2024-01-15</date>
+            <time>09:00-10:30</time>
+        </lesson>
+        <lesson no="2" complex="COMP002">
+            <date>2024-01-15</date>
+            <time>11:00-12:30</time>
+        </lesson>
+        <lesson no="3" complex="COMP001">
+            <date>2024-01-16</date>
+            <time>14:00-15:30</time>
+        </lesson>
+        <lesson no="4" complex="COMP003">
+            <date>2024-01-16</date>
+            <time>16:00-17:30</time>
+        </lesson>
+        <lesson no="5" complex="COMP002">
+            <date>2024-01-17</date>
+            <time>10:00-11:30</time>
+        </lesson>
+    </lessons>
+</timeTable>
